@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gra ludzi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="okno">
+        <h2>Najleprza gra w Twoim życiu!</h2>
+        <p>Zadaniem jest zbieranie ludzi (+1) i unikanie nieludzi (-3)</p>
+        <div>
+            <img src="humans/human1.png">
+            <span>Ludz (+1 punkt)</span>
+        </div>
+        <div>
+            <img class="nieludz" src="humans/human1.png">
+            <span>Nieludz (-3 punkty)</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <img src="object.png" alt="" id="obiekt">
+    </div>
+
+    <script src="script/obiekt.js"></script>
+    <script src="script/human.js"></script>
+    <script src="script/script.js"></script>
+</body>
+
+</html>

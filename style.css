@@ -1,0 +1,71 @@
+#obiekt {
+    width: 150px;
+    z-index: 1;
+    /* transition: left 0.3s linear, top 0.3s linear; */
+}
+
+#ludz {
+    display: none;
+    width: 100px;
+    transition: left 0.2s linear, top 0.2s linear;
+}
+
+.licznik {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 200px;
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 50px;
+    border-radius: 20px;
+    z-index: 10000;
+}
+
+body {
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 1200px;
+    overflow: hidden;
+}
+
+#okno {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: sans-serif;
+    font-size: 22px;
+    z-index: 9999;
+}
+
+#okno img {
+    width: 120px;
+    margin: 10px;
+}
+
+#okno div {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+
+#okno span {
+    margin-left: 10px;
+}
+
+.nieludz {
+    filter: brightness(0.95) contrast(1.05) saturate(1.3) hue-rotate(90deg);
+}
